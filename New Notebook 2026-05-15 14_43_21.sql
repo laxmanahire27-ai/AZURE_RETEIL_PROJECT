@@ -8,7 +8,8 @@
 
 -- COMMAND ----------
 
-
+-- MAGIC %python
+-- MAGIC name='ajay'
 
 -- COMMAND ----------
 
