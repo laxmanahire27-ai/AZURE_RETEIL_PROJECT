@@ -5,3 +5,12 @@
 -- COMMAND ----------
 
 8*6
+
+-- COMMAND ----------
+
+
+
+-- COMMAND ----------
+
+-- MAGIC %md
+-- MAGIC raj
